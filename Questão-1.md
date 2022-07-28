@@ -23,9 +23,7 @@ Para melhorar a manutenibilidade do código as minhas sugestões seriam as segui
 
 4. Remover toda e qualquer referência de banco de dados ou persistência das classe de domínio da aplicação, migrando tudo para uma camada de persistência (Que contém as entidades e repositórios) e utlizando DTOs para transferir os dados.
 
-5. Os repositório ficam responsáveis por persistir as entidades a partir dos DTOs enviados pelas classes de domínio, assim como consultas destas entidades.
-
-6. As próprias entidades ficam responsáveis por se construir a partir de um método build.
+5. Os repositório ficam responsáveis por persistir as entidades, assim como consultas destas entidades.
 
 7. Criar testes unitários para validar a funcionalidades dos repositórios e entidades.
 
